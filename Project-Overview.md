@@ -7,7 +7,7 @@ The Twitter API authenticates the user and allows the app to post tweets. The tw
 ##### Twilio API: 
 #### Controllers:
 ##### Customer Controller:
-The customer controller is used to create, manipulate, and disable the customer model.
+The customer controller is used to create and disable customers. The Customer Controller works with the customer model.
 ##### Facebook Controller:
 ##### Twitter Controller
 
