@@ -9,6 +9,7 @@ The Twitter API authenticates the user and allows the app to post tweets. The tw
 ##### Customer Controller:
 The customer controller is used to create and disable customers. The Customer Controller works with the customer model.
 ##### Facebook Controller:
+The Facebook Controller is used to link Facebook accounts. This creates a new Instance of a FacebookAuth Model.
 ##### Twitter Controller
 
 #### Models
