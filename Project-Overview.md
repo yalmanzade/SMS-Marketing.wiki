@@ -6,7 +6,8 @@ The Twitter API authenticates the user and allows the app to post tweets. The tw
 ##### Facebook API: 
 ##### Twilio API: 
 #### Controllers
-##### Customer Controllers
+##### Customer Controllers:
+
 #### Models
 #### Services
 
