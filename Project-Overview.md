@@ -8,8 +8,8 @@ The Twitter API posts Tweets. The tweet can include an image or not. For more in
 
 #### Controllers
 ##### Customer Controllers:
-##### Twitter Controller:
-The Twitter controller will authenticate the users, and save the user credentials. It also disables Twitter if the user decides to do so.
+##### Twitter Controller
+The Twitter controller will authenticate the users, and save the user credentials. It stores the credentials in a database table so the user does not have to authenticate every time they create a post. It can disable Twitter if the user decides to do so.
 
 #### Models
 ##### AppUser:
