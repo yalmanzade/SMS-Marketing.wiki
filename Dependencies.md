@@ -6,4 +6,4 @@ Below is a list of dependencies that the SMS-Service requires to execute appropr
 
 * [Entity Framework](): We use Entity Framework to scaffold the views, generate the database tables and update the database.
 
-* [Identity Framework](https://learn.microsoft.com/en-us/aspnet/identity/overview/getting-started/introduction-to-aspnet-identity): We use entity framework to authenticate users. We modified the default user model. We use the AppUser model as our identity object. We decided not to use Identity Roles for simplicity's sake. However, I would encourage you to do so. We authorize users we use properties in the AppUser model.
+* [Identity Framework](https://learn.microsoft.com/en-us/aspnet/identity/overview/getting-started/introduction-to-aspnet-identity): We use Identity framework to authenticate users. We modified the default user model. We use the AppUser model as our identity object. We decided not to use Identity Roles for simplicity's sake. However, I would encourage you to do so. We authorize users by using properties in the AppUser model.
