@@ -7,7 +7,10 @@ The Twitter API posts Tweets. The tweet can include an image or not. For more in
 ##### Twilio API: 
 
 #### Controllers
-##### Customer Controllers:
+##### Facebook Controller:
+The Facebook Controller manipulates the Facebook data from the Facebook Table in the database. CD functions for the Facebook table are located here. As of this moment, it permanently removes the Facebook account from the database rather than disabling it. This enables the business to sync a new Facebook account to their organization if they are unable to access their old account.
+##### Customer Controller:
+The customer controller is used to create and disable customers from the customers Table in the database. The data is persistent, meaning a disabled customer still stays in the database. At the moment there is no way to re-activate the customer. Most views related to the customer are controlled here. The exception being the customer partial page used by the Organization controller. 
 ##### Twitter Controller
 The Twitter controller will authenticate the users, and save the user credentials. It stores the credentials in a database table so the user does not have to authenticate every time they create a post. It can disable Twitter if the user decides to do so.
 
