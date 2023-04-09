@@ -16,6 +16,8 @@ The Twitter controller will authenticate the users, and save the user credential
 The AppUser model is the identity object used to represent an app user. The same model is used for all users. You can update the model and properties to do more things. You can use migrations to apply the changes.
 ##### TwitterAuth: 
 This model is used to store Twitter credentials for each organization.
+##### FacebookAuth:
+This model is used to store Facebook credentials for each organization. As of this moment, Facebook integration requires a developer account in order to function properly, as we couldn't get permission for 1 button authentication from Facebook.
 ##### Organization: 
 The organization model is used to represent organizations. Some ViewModels are passed to the views to display more data. One example of this is the [Organization/Customers](https://github.com/yalmanzade/SMS-Marketing/blob/main/SMS-Marketing/Views/Organization/Customers.cshtml) view. This is the customer view model.
 
