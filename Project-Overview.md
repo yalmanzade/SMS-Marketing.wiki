@@ -13,6 +13,8 @@ The Facebook Controller manipulates the Facebook data from the Facebook Table in
 The customer controller is used to create and disable customers from the customers Table in the database. The data is persistent, meaning a disabled customer still stays in the database. At the moment there is no way to re-activate the customer. Most views related to the customer are controlled here. The exception being the customer partial page used by the Organization controller. 
 ##### Twitter Controller
 The Twitter controller will authenticate the users, and save the user credentials. It stores the credentials in a database table so the user does not have to authenticate every time they create a post. It can disable Twitter if the user decides to do so.
+##### TwilioReceive:
+TwilioReceive is responsible for signing up customers over SMS using Twilio. It also allows the user to unsubscribe from messages as well. This will create new customers in the customer model recording their name number and associated organization along with subscribe status. This should be under the API section but, webhooks were having problems locating the file when it was within that folder and this is the location it actually resides.
 
 #### Models
 ##### AppUser:
