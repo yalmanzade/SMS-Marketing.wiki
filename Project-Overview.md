@@ -5,6 +5,7 @@ The following sections describe most components in the project directory
 The Twitter API posts Tweets. The tweet can include an image or not. For more information about LinqToTwitter, the underlying library, [read these docs](https://github.com/yalmanzade/SMS-Marketing/wiki/Dependencies). Before you can use this library, you must apply for a developer account with Twitter. You will also need to apply for elevated permissions to post Tweets. This process will require you to provide more information about the app. You must have two-factor authentication turned on. [Twitter Developers](https://developer.twitter.com/)
 ##### Facebook API: 
 ##### Twilio API: 
+The Twilio API is responsible for sending text messages to customers that have been created (see customer controller). For the purposes of this application, you will need to purchase a phone number through the system administrator and add it to your account. Then, you will have access to sending texts to all customers that have been created for your organization. In order to send an image or video to your customers however, you will need to provide a working link in the link section of the post, when sms is enabled the link will then be used to send the video or image you wanted to send.
 
 #### Controllers
 ##### Facebook Controller:
